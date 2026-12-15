@@ -52,7 +52,7 @@ Individual sources run on free tiers and can rate-limit; the page shows how many
 ## Privacy
 
 - The IP you query is sent to the third-party APIs listed above — that is inherent to how IP lookup works, and the page says so.
-- History and favourites are stored only in your browser's `localStorage`. Nothing is collected server-side.
+- History and favourites are stored only in your browser's `localStorage`. There is no database of query records on the server side (requests relayed through the Worker still produce Cloudflare's standard edge logs).
 
 ## About
 
