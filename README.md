@@ -1,5 +1,7 @@
 # Zephyr IP PURE
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A free IP purity checker that cross-references up to 12 data sources to tell you how "clean" an IP address looks — datacenter or residential, blacklisted or not, how it routes, and what it exposes.
 
 **Live site: https://pure.kurisu0721.dpdns.org**
